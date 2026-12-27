@@ -1,3 +1,5 @@
+> 本插件已於 2026-12 退役，不再更新。
+
 # LLib
 
 Dalamud 插件共用函式庫，由 Liza Carvelli 開發（原用於 `Gearsetter` 插件），提供職業/裝備欄位列舉
